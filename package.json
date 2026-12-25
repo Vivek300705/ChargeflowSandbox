@@ -1,0 +1,22 @@
+{
+  "name": "chargeflow-sandbox",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Unofficial sample: a local sandbox for the platform (Evidence-as-a-Service) part of the Chargeflow API.",
+  "license": "MIT",
+  "type": "module",
+  "bin": "./cli.js",
+  "exports": "./index.js",
+  "files": [
+    "cli.js",
+    "index.js",
+    "schemas.json"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node cli.js",
+    "test": "node --test"
+  }
+}
